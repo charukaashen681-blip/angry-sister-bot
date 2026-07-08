@@ -58,7 +58,7 @@ if prompt := st.chat_input("එයාට මොනවා හරි කියන�
         
         # 18+ සහ කුණුහරප බ්ලොක් නොවී වැඩ කරන්න 'Dolphin' හෝ 'Goliath' වගේ Uncensored මොඩල් එකක් පාවිච්චි කරන්න
         data = {
-            "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition:free",
+            "model": "meta-llama/llama-3-8b-instruct:free",
             "messages": st.session_state.messages
         }
         
